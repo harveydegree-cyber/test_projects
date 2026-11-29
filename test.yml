@@ -1,0 +1,33 @@
+#this is a test yaml file on a remote github repository
+team: steelers
+coach: mike tomlin
+players:
+  - name: ben roethlisberger
+    position: quarterback
+    number: 7
+  - name: antonio brown
+    position: wide receiver
+    number: 84
+team description: The Pittsburgh Steelers are a professional American football team based in Pittsburgh, Pennsylvania. They compete in the National Football League (NFL) as a member club of the league's American Football Conference (AFC) North division.
+founding year: 1933
+information: The Steelers have a rich history and are known for their strong defense and passionate fan base. They have won multiple Super Bowl championships and have produced numerous Hall of Fame players.
+superbowl wins:
+  - year: 1974
+    opponent: Minnesota Vikings
+    score: 16-6
+  - year: 1975
+    opponent: Dallas Cowboys
+    score: 21-17
+  - year: 1978
+    opponent: Dallas Cowboys
+    score: 35-31
+  - year: 1979
+    opponent: Los Angeles Rams
+    score: 31-19
+  - year: 2005
+    opponent: Seattle Seahawks
+    score: 21-10
+  - year: 2008
+    opponent: Arizona Cardinals
+    score: 27-23
+is ranking: The Steelers are consistently ranked among the top teams in the NFL, known for their competitive spirit and strong performance on the field.
